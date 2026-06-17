@@ -24,7 +24,7 @@ fog-project-os-deploy/
 imagée et : renomme la machine selon son tag d'inventaire FOG, prépare la jonction
 au domaine (placeholder à compléter selon l'environnement), et active l'agent de
 supervision Zabbix (cf. dépôt
-[`monitoring`]([../](https://github.com/2Randi/monitoring.git))).
+https://github.com/2Randi/monitoring.git
 
 ```bash
 ./scripts/postinstall-hook.sh -t PC-COMPTA-042 --dry-run
